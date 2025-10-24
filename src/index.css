@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* custom helpers */
+:root {
+  --knet-blue: #083b78;
+  --knet-green: #3fb07f;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-white text-gray-800 font-sans;
+   margin: 0;
+  padding: 0;
+  position: relative;
+}
+/* html, body {
+  overflow-x: hidden;
+} */
+ html{
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+ }
+
